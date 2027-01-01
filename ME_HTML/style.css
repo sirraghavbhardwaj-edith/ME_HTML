@@ -1,0 +1,609 @@
+
+/* =====================================
+   RAGHAV - THE UNWRITTEN
+   Complete Website Stylesheet
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #11100f;
+    color: #eee8dc;
+    font-family: Georgia, serif;
+}
+
+/* =====================================
+   NAVIGATION BAR
+===================================== */
+
+.navbar {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #11100f;
+    position: relative;
+    z-index: 10;
+}
+
+.navbar h2 {
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.navbar h2 span,
+footer h2 span {
+    color: #bd795f;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #c7bfb2;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #bd795f;
+}
+
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 650px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background: #171412;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.small-heading,
+.section-label {
+    color: #bd795f;
+    letter-spacing: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1.08;
+    font-weight: normal;
+}
+
+.hero h1 i,
+.story h2 i,
+.thoughts h2 i,
+.cinema h2 i,
+.contact h2 i {
+    color: #bd795f;
+    font-weight: normal;
+}
+
+.hero-text {
+    margin-top: 30px;
+    color: #b6aca0;
+    line-height: 1.8;
+    max-width: 440px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 25px;
+    border: 1px solid #bd795f;
+    color: #eee8dc;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: #bd795f;
+    color: #11100f;
+}
+
+
+/* =====================================
+   CIRCULAR BACKGROUND SHAPES
+===================================== */
+
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.circle-one {
+    width: 480px;
+    height: 480px;
+    border: 1px solid rgba(189, 121, 95, 0.35);
+    right: 8%;
+    top: 12%;
+    animation: rotateCircle 25s linear infinite;
+}
+
+.circle-two {
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(
+        circle,
+        rgba(189, 121, 95, 0.22),
+        transparent 70%
+    );
+    right: 13%;
+    top: 22%;
+}
+
+@keyframes rotateCircle {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.hero-note {
+    position: absolute;
+    bottom: 45px;
+    right: 10%;
+    text-align: right;
+    color: #bd795f;
+    font-style: italic;
+    font-size: 15px;
+    z-index: 2;
+}
+
+.hero-note span {
+    display: block;
+    color: #8c8176;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.side-text {
+    position: absolute;
+    right: 25px;
+    top: 40%;
+    writing-mode: vertical-rl;
+    color: #796e64;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+/* =====================================
+   MY STORY SECTION
+===================================== */
+
+.story {
+    padding: 120px 12%;
+    background: #e9dfce;
+    color: #211c19;
+}
+
+.story h2 {
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 1.3;
+    font-weight: normal;
+    max-width: 800px;
+}
+
+.story h2 i {
+    color: #a45e48;
+}
+
+.story-content {
+    margin-top: 45px;
+    max-width: 650px;
+    font-family: Arial, sans-serif;
+    color: #61574e;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.story-content p {
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   THOUGHTS SECTION
+===================================== */
+
+.thoughts {
+    padding: 110px 10%;
+    background: #11100f;
+}
+
+.thoughts h2,
+.cinema h2 {
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: normal;
+    margin-bottom: 55px;
+}
+
+.thought-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.thought-card {
+    padding: 35px 25px;
+    border: 1px solid #40332c;
+    min-height: 240px;
+    transition: 0.3s;
+}
+
+.thought-card:hover {
+    transform: translateY(-8px);
+    border-color: #bd795f;
+}
+
+.thought-card span {
+    color: #bd795f;
+    font-size: 12px;
+}
+
+.thought-card h3 {
+    font-size: 26px;
+    font-weight: normal;
+    margin: 25px 0 15px;
+}
+
+.thought-card p {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #a89d91;
+}
+
+
+/* =====================================
+   POETRY SECTION
+===================================== */
+
+.poetry {
+    padding: 120px 10%;
+    background: #e9dfce;
+    color: #211c19;
+}
+
+.poetry .section-label {
+    color: #a45e48;
+}
+
+.poetry h2 {
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: normal;
+    margin-bottom: 55px;
+}
+
+.poetry h2 i {
+    color: #a45e48;
+}
+
+.poem-container {
+    max-width: 850px;
+    margin: auto;
+    padding: 55px;
+    border: 1px solid #c7b9a5;
+    background: #eee5d6;
+    position: relative;
+}
+
+.poem-heading {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.poem-heading span,
+.fragment-card span {
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: #a45e48;
+}
+
+.poem-heading h3 {
+    font-size: 42px;
+    font-weight: normal;
+    margin: 18px 0 10px;
+}
+
+.poem-heading p {
+    color: #817267;
+    font-style: italic;
+}
+
+.poem-text {
+    white-space: pre-line;
+    font-size: 17px;
+    line-height: 2.1;
+    color: #44372f;
+    text-align: center;
+}
+
+.poem-author {
+    text-align: right;
+    margin-top: 45px;
+    color: #a45e48;
+    font-style: italic;
+    font-size: 19px;
+}
+
+
+/* =====================================
+   PERSONAL FRAGMENTS
+===================================== */
+
+.personal-fragments {
+    margin-top: 110px;
+}
+
+.fragment-card {
+    max-width: 850px;
+    padding: 45px;
+    margin: 25px auto;
+    background: #211b18;
+    color: #eee8dc;
+    border-radius: 50px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.fragment-card:hover {
+    transform: translateY(-6px);
+}
+
+.fragment-card h3 {
+    font-size: clamp(24px, 4vw, 38px);
+    font-weight: normal;
+    line-height: 1.5;
+    margin: 25px 0;
+}
+
+.fragment-card p {
+    color: #bd795f;
+    font-style: italic;
+}
+
+
+/* =====================================
+   CINEMA SECTION
+===================================== */
+
+.cinema {
+    padding: 110px 10%;
+    background: #211b18;
+}
+
+.cinema-list > div {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 28px 0;
+    border-bottom: 1px solid #49382f;
+    transition: 0.3s;
+}
+
+.cinema-list > div:hover {
+    padding-left: 12px;
+}
+
+.cinema-list span {
+    color: #bd795f;
+    font-size: 13px;
+}
+
+.cinema-list h3 {
+    font-size: 23px;
+    font-weight: normal;
+    width: 260px;
+}
+
+.cinema-list p {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #b6a99d;
+}
+
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+.contact {
+    padding: 120px 10%;
+    text-align: center;
+    background: #e9dfce;
+    color: #211c19;
+}
+
+.contact h2 {
+    font-size: clamp(38px, 5vw, 65px);
+    font-weight: normal;
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.3;
+}
+
+.contact h2 i {
+    color: #a45e48;
+}
+
+.contact > p:not(.section-label) {
+    font-family: Arial, sans-serif;
+    color: #61574e;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.contact a {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 30px;
+    color: #eee8dc;
+    background: #211c19;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    background: #a45e48;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    padding: 45px 10%;
+    text-align: center;
+    background: #11100f;
+}
+
+footer h2 {
+    letter-spacing: 4px;
+    font-size: 24px;
+}
+
+footer p {
+    color: #a89d91;
+    margin: 15px 0 25px;
+    font-style: italic;
+}
+
+footer small {
+    color: #766d65;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 650px;
+        padding: 60px 8%;
+    }
+
+    .circle-one {
+        width: 300px;
+        height: 300px;
+        right: -100px;
+    }
+
+    .circle-two {
+        width: 220px;
+        height: 220px;
+        right: -50px;
+    }
+
+    .hero-note {
+        right: 8%;
+        bottom: 25px;
+    }
+
+    .side-text {
+        display: none;
+    }
+
+    .thought-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cinema-list > div {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .cinema-list h3 {
+        width: 100%;
+    }
+
+    .cinema-list p {
+        width: 100%;
+    }
+
+    .poem-container {
+        padding: 30px 18px;
+    }
+
+    .poem-text {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    .poem-heading h3 {
+        font-size: 34px;
+    }
+
+    .fragment-card {
+        padding: 30px 20px;
+    }
+
+    .story,
+    .thoughts,
+    .poetry,
+    .cinema,
+    .contact {
+        padding: 80px 7%;
+    }
+}
+
